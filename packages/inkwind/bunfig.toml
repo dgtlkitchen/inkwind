@@ -1,0 +1,9 @@
+telemetry = false
+
+[test]
+root = "tests"
+preload = ["./tests/setup/preload.ts"]
+# coverage = true
+coveragePathIgnorePatterns = ["tests/**"]
+# coverageThreshold = { lines = 0.9, functions = 0.9, statements = 0.9 }
+coverageSkipTestFiles = true

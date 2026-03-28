@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: release-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Prepare Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Create Release
+        id: release
+        uses: googleapis/release-please-action@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+          target-branch: main
+
+      - name: Write release summary
+        run: |
+          {
+            echo "## Release Result"
+            echo ""
+            echo "- Release created: \`${{ steps.release.outputs.release_created }}\`"
+            echo "- Tag: \`${{ steps.release.outputs.tag_name || 'n/a' }}\`"
+            echo "- Version: \`${{ steps.release.outputs.version || 'n/a' }}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

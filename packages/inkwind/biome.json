@@ -1,0 +1,16 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.9/schema.json",
+	"extends": "//",
+	"files": {
+		"includes": [
+			"./src/**",
+			"./tests/**",
+			"./scripts/**",
+			"./package.json",
+			"./README.md",
+			"./AGENTS.md",
+			"../../tsconfig.build.json",
+			"./biome.json"
+		]
+	}
+}

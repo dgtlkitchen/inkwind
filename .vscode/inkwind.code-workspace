@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "repo",
+			"path": ".."
+		},
+		{
+			"name": "examples",
+			"path": "../examples"
+		},
+		{
+			"name": "inkwind",
+			"path": "../packages/inkwind"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"examples": true,
+			"packages": true
+		}
+	}
+}

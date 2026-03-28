@@ -1,0 +1,43 @@
+{
+	"compilerOptions": {
+		"allowImportingTsExtensions": true,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"jsx": "react-jsx",
+		"lib": [
+			"ES2023"
+		],
+		"module": "ESNext",
+		"moduleDetection": "force",
+		"moduleResolution": "Bundler",
+		"noEmit": true,
+		"noFallthroughCasesInSwitch": true,
+		"noImplicitOverride": true,
+		"noUncheckedIndexedAccess": true,
+		"paths": {
+			"inkwind": [
+				"./packages/inkwind/src/index.ts"
+			],
+			"inkwind/animation": [
+				"./packages/inkwind/src/animation.ts"
+			]
+		},
+		"skipLibCheck": true,
+		"strict": true,
+		"target": "ES2023",
+		"types": [
+			"bun-types"
+		]
+	},
+	"exclude": [
+		"packages/inkwind/dist/**"
+	],
+	"include": [
+		"examples/**/*.ts",
+		"examples/**/*.tsx",
+		"packages/inkwind/src/**/*.ts",
+		"packages/inkwind/src/**/*.tsx",
+		"packages/inkwind/tests/**/*.ts",
+		"packages/inkwind/tests/**/*.tsx"
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"dependencies": {
+		"ink": "catalog:",
+		"inkwind": "workspace:*",
+		"react": "catalog:"
+	},
+	"name": "@inkwind/examples",
+	"private": true,
+	"scripts": {
+		"start": "bun ./index.tsx",
+		"watch": "bun --watch ./index.tsx"
+	},
+	"type": "module"
+}

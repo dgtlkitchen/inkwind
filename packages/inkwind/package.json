@@ -1,0 +1,61 @@
+{
+	"author": "Marius Modlich <hi@vexx.sh>",
+	"dependencies": {
+		"motion": "catalog:",
+		"neverthrow": "catalog:"
+	},
+	"description": "Terminal UI primitives and style utilities for Ink",
+	"engines": {
+		"node": ">=24"
+	},
+	"exports": {
+		".": {
+			"import": "./dist/esm/index.js",
+			"types": "./dist/types/index.d.ts"
+		},
+		"./animation": {
+			"import": "./dist/esm/animation.js",
+			"types": "./dist/types/animation.d.ts"
+		},
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist",
+		"LICENSE",
+		"NOTICE",
+		"README.md"
+	],
+	"keywords": [
+		"ink",
+		"terminal",
+		"component",
+		"ui",
+		"style"
+	],
+	"license": "Apache-2.0",
+	"main": "./dist/esm/index.js",
+	"name": "inkwind",
+	"peerDependencies": {
+		"ink": "catalog:peers",
+		"react": "catalog:peers"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"scripts": {
+		"build": "bun run clean && bun run build:js && bun run build:types",
+		"build:js": "bun run ./scripts/build.ts",
+		"build:types": "bunx tsc -p ../../tsconfig.build.json",
+		"check": "bunx tsc --noEmit -p ../../tsconfig.json",
+		"clean": "bun -e \"await import('node:fs/promises').then(({rm}) => rm('./dist', { recursive: true, force: true }))\"",
+		"lint": "biome check ./src ./tests ./scripts ./package.json ../../tsconfig.build.json",
+		"lint:fix": "biome check ./src ./tests ./scripts ./package.json ../../tsconfig.build.json --fix",
+		"lint:fixunsafe": "biome check ./src ./tests ./scripts ./package.json ../../tsconfig.build.json --fix --unsafe",
+		"test:coverage": "bun test --coverage",
+		"test:unit": "bun test"
+	},
+	"sideEffects": false,
+	"type": "module",
+	"types": "./dist/types/index.d.ts",
+	"version": "1.0.0"
+}

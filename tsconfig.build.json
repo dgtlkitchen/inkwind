@@ -1,0 +1,20 @@
+{
+	"compilerOptions": {
+		"declaration": true,
+		"declarationMap": true,
+		"emitDeclarationOnly": true,
+		"noEmit": false,
+		"outDir": "./packages/inkwind/dist/types",
+		"rootDir": "./packages/inkwind/src"
+	},
+	"exclude": [
+		"./examples/**",
+		"./packages/inkwind/dist/**",
+		"./packages/inkwind/tests/**"
+	],
+	"extends": "./tsconfig.json",
+	"include": [
+		"./packages/inkwind/src/**/*.ts",
+		"./packages/inkwind/src/**/*.tsx"
+	]
+}
