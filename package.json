@@ -22,7 +22,7 @@
 		"chalk-template": "1.1.2",
 		"gradient-string": "3.0.0",
 		"husky": "9.1.7",
-		"ink": "6.8.0",
+		"ink": "7.0.0",
 		"ink-gradient": "4.0.0",
 		"react": "19.2.4",
 		"release-please": "17.3.0",
